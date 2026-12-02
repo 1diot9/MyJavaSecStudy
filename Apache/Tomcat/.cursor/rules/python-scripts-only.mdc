@@ -1,0 +1,11 @@
+---
+description: 本仓库的脚本只用 Python，不写 PowerShell
+alwaysApply: true
+---
+
+# 脚本语言
+
+- 新增或修改的实验脚本、PoC、正常请求对照，一律写 Python（`.py`）。
+- 不要新增 `.ps1`，也不要为同一功能再配一份 PowerShell。
+- 已有的 `scripts/start.ps1`、`scripts/logs.ps1`、`scripts/stop.ps1` 先保留，除非用户明确要求改成 Python。
+- PoC 和正常请求脚本按 `AGENTS.md` 写成交互式：运行后用 `labhttp.choose` 先选目标，再选请求包，不使用命令行参数。

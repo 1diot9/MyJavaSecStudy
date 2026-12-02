@@ -1,0 +1,13 @@
+server {
+    listen 8080;
+    server_name _;
+
+    location / {
+        proxy_pass http://${BACKEND}:8080;
+        proxy_http_version 1.1;
+        proxy_set_header Host $host;
+        proxy_set_header Connection "";
+        proxy_request_buffering off;
+        proxy_buffering off;
+    }
+}
