@@ -1,0 +1,23 @@
+# Downloaded Tomcat distributions and extracted sources
+/artifacts/*
+!/artifacts/taglibs-standard-spec-1.2.5-migrated-0.0.1.jar
+!/artifacts/taglibs-standard-impl-1.2.5-migrated-0.0.1.jar
+/sources/
+
+# Generated local Tomcat instances
+/runtime/
+
+# Local archives and build outputs
+*.zip
+*.tar
+*.tar.gz
+*.tgz
+*.7z
+*.class
+*.py[cod]
+__pycache__/
+
+# Local IDE settings
+.idea/
+.vscode/
+.git/
