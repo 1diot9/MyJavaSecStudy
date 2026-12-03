@@ -1,4 +1,4 @@
-# Tomcat CVE 实验环境（建设中）
+# Tomcat CVE 实验环境
 
 在本机为 16 个 Tomcat CVE 各准备一对「易受影响版本 / 修复版本」实例，用来对照调试。每个实例有独立的 HTTP 端口和 JDWP 调试端口，可以用 Docker Compose 启动，也可以不经 Docker 直接在本机启动。只有部分案例完成了漏洞触发验证，各案例的触发条件和验证状态记录在 `case.json` 的 `conditions`、`status` 字段。
 
