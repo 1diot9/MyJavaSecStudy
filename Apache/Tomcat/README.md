@@ -31,7 +31,6 @@ tomcat-vuln-lab/
 
 - `artifacts/` 中的 Tomcat 下载包、`sources/` 和 `runtime/` 是下载或生成的内容，已在 `.gitignore` 中；项目压缩包和 Python 缓存也不会提交。`artifacts/` 里的两个 JSTL 包 `taglibs-standard-*-1.2.5-migrated-0.0.1.jar` 是 Docker 构建依赖，由项目提供。
 - `proxy/stream.conf.template` 是四层转发，供 CVE-2023-45648、CVE-2023-46589 的 `compose.yml` 使用；`proxy/default.conf.template` 是反向代理，目前没有被引用。
-- `.cursor/rules/` 是给编辑器的规则，内容与 `AGENTS.md` 一致。
 
 `app/lab` 的页面：
 
