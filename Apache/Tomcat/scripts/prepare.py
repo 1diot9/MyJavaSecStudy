@@ -4,7 +4,7 @@ ROOT = Path(__file__).resolve().parents[1]
 parser = argparse.ArgumentParser(description='Download and verify official Tomcat release artifacts')
 parser.add_argument('cve')
 parser.add_argument('mode', choices=['vulnerable','fixed'])
-parser.add_argument('--proxy', default='', help='Host HTTP proxy, e.g. http://127.0.0.1:5337')
+parser.add_argument('--proxy', default='', help='Host HTTP proxy, e.g. http://127.0.0.1:10808')
 args = parser.parse_args()
 case_path = ROOT / 'cases' / args.cve.upper() / 'case.json'
 if not case_path.is_file():

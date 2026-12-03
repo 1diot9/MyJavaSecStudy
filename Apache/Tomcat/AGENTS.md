@@ -23,6 +23,6 @@ packet = labhttp.choose("选择请求包", PACKETS)
 
 发起请求时**不要**用 `urllib.request.ProxyHandler` 访问 `127.0.0.1` 靶场：在 Windows 上常因 `proxy_bypass` 仍直连，本机代理抓不到包。应使用 `http.client` 连接代理地址，请求行写**绝对 URL**（例如 `GET http://127.0.0.1:18084/lab/session.jsp`），这样流量才会进入正向代理。
 
-新增或修改带代理选项的脚本时，在选目标之后调用 `labhttp_client.choose_proxy()`，并把得到的 `proxy_url` 传给 `labhttp_client.exchange()`。宿主机用 `prepare.py` / `start.ps1` 下载 Tomcat 时，直连失败后的重试代理默认也是 `http://127.0.0.1:5337`（`-Proxy` 可覆盖）。
+新增或修改带代理选项的脚本时，在选目标之后调用 `labhttp_client.choose_proxy()`，并把得到的 `proxy_url` 传给 `labhttp_client.exchange()`。宿主机使用启动脚本下载 Tomcat 时，直连失败后的重试代理默认为 `http://127.0.0.1:10808`（可通过代理参数覆盖）。
 
 若脚本已选代理仍无流量，在抓包工具中确认：监听端口一致、代理类型为 HTTP、并已开启**捕获本机 / localhost（127.0.0.1）**。

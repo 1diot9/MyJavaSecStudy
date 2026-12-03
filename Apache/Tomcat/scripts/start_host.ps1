@@ -14,8 +14,8 @@ foreach ($m in $modes) {
     if ($Proxy) { $arguments += @('--proxy', $Proxy) }
     & python @arguments
     if ($LASTEXITCODE -ne 0 -and -not $Proxy) {
-        Write-Warning 'Direct download failed; retrying via http://127.0.0.1:5337'
-        & python (Join-Path $PSScriptRoot 'prepare.py') $cveName $m --proxy 'http://127.0.0.1:5337'
+        Write-Warning 'Direct download failed; retrying via http://127.0.0.1:10808'
+        & python (Join-Path $PSScriptRoot 'prepare.py') $cveName $m --proxy 'http://127.0.0.1:10808'
     }
     if ($LASTEXITCODE -ne 0) { throw "Artifact preparation failed for $m" }
 }

@@ -12,8 +12,8 @@ $arguments = @((Join-Path $PSScriptRoot 'prepare.py'), $cveName, $Mode)
 if ($Proxy) { $arguments += @('--proxy', $Proxy) }
 & python @arguments
 if ($LASTEXITCODE -ne 0 -and -not $Proxy) {
-    Write-Warning 'Direct download failed; retrying via http://127.0.0.1:5337'
-    & python (Join-Path $PSScriptRoot 'prepare.py') $cveName $Mode --proxy 'http://127.0.0.1:5337'
+    Write-Warning 'Direct download failed; retrying via http://127.0.0.1:10808'
+    & python (Join-Path $PSScriptRoot 'prepare.py') $cveName $Mode --proxy 'http://127.0.0.1:10808'
 }
 if ($LASTEXITCODE -ne 0) { throw 'Artifact preparation failed' }
 & docker compose -f $caseFile --profile $Mode up -d --build

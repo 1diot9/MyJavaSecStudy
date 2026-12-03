@@ -4,7 +4,7 @@
 
 ## 环境要求
 
-- Windows PowerShell、Python 3.12。
+- Python 3.12；Windows 可用 PowerShell 或 Git Bash，Docker 方式也可使用 Linux/macOS 的 Bash。
 - Docker 方式：Docker Desktop 与 Compose，能访问 Apache 归档和 Docker Hub。
 - 本机方式：JDK 11 以上（推荐 17）。默认查找 `D:\sec_software\jdks\jdk-17.0.16`、`jdk-17.0.12`，也可以用环境变量 `LAB_JAVA_HOME` 或 `JAVA_HOME` 指定。
 
@@ -80,6 +80,17 @@ tomcat-vuln-lab/
 - `-Proxy` 只用于宿主机下载 Tomcat 制品，不改变 Docker 的代理设置。
 - 镜像名为 `tomcat-cve-lab:<版本>`，Compose 项目名为 `lab-<cve 小写>`。
 
+Bash 入口（Linux、macOS 或 Windows Git Bash）：
+
+```bash
+bash scripts/start.sh CVE-2023-45648 --mode vulnerable
+bash scripts/start.sh CVE-2023-45648 --mode fixed --proxy http://127.0.0.1:10808
+bash scripts/logs.sh CVE-2023-45648
+bash scripts/stop.sh CVE-2023-45648
+```
+
+`--mode` 默认为 `vulnerable`；`--proxy` 可省略，直连下载失败时会使用 `http://127.0.0.1:10808` 重试。默认使用 `python3`，Windows Git Bash 使用 `python`；可通过 `PYTHON` 环境变量指定 Python 3.12 解释器。
+
 ### 本机方式
 
 ```powershell
@@ -95,6 +106,8 @@ python scripts\host_lab.py start|stop|prepare [<CVE>] [vulnerable|fixed|both]
 | `host_lab.py` | `prepare` 只生成运行目录；`start` 生成后启动，实例已在运行则跳过；`stop` 运行 `shutdown.bat` 并结束残留进程。`<CVE>` 默认 `CVE-2024-50379`，模式默认 `both` |
 
 `host_lab.py` 把 `artifacts/apache-tomcat-<版本>.tar.gz` 解压到 `runtime/host/<CVE>/<模式>/`，把 `app/lab` 复制为 `webapps/lab`，把 `server.xml` 的 HTTP 端口改成 `case.json` 里的端口（关闭端口是 HTTP 端口减 40），再写入 `bin/setenv.bat` 设定 JDK 和 JDWP 参数。标准输出写到运行目录的 `logs/lab-stdout.log`。
+
+Windows Git Bash 也可运行 `bash scripts/start_host.sh CVE-2024-50379 --mode both` 和 `bash scripts/stop_host.sh CVE-2024-50379 --mode both`。启动脚本支持 `--proxy URL`，默认使用 `python`，可用 `PYTHON` 覆盖。本机实现依赖 Windows 命令和 Tomcat 的 `.bat` 文件，不支持 Linux/macOS。
 
 本机方式不执行 `entrypoint.sh` 的案例配置，也没有 CVE-2023-45648、CVE-2023-46589 前面的 Nginx 转发，目前只给 CVE-2024-50379 做了配置（DefaultServlet 可写、开启 `sun.io.useCanonCaches`）。其他案例请用 Docker 方式。本机方式下 HTTP 与 JDWP 端口监听所有网卡，只靠 Windows 防火墙隔离。
 
@@ -231,7 +244,7 @@ CVE-2023-28708 的包都是不带 Cookie 的 GET，入口是 `/lab/forwarded.jsp
 
 | 用途 | 配置方式 |
 | --- | --- |
-| 下载 Tomcat 制品 | `start.ps1`、`start_host.ps1` 的 `-Proxy`，或 `prepare.py` 的 `--proxy`。两个 `.ps1` 在不指定 `-Proxy` 且直连失败时，自动改用 `http://127.0.0.1:5337` 重试；`prepare.py` 本身不重试 |
+| 下载 Tomcat 制品 | PowerShell 启动脚本的 `-Proxy`、Bash 启动脚本的 `--proxy`，或 `prepare.py` 的 `--proxy`。启动脚本未指定代理且直连失败时，自动改用 `http://127.0.0.1:10808` 重试；`prepare.py` 本身不重试 |
 | 拉取基础镜像 | Docker Desktop 设置里的 daemon 代理 |
 | 构建镜像时 buildx 访问 Docker Hub | 不使用 daemon 代理。Docker Hub 直连不通时，先在当前终端设置环境变量再运行 `start.ps1` |
 | 请求脚本抓包（Reqable 等） | 脚本内的「选择出口」，默认代理是 `http://127.0.0.1:5337`；抓包工具要开启捕获本机（127.0.0.1）流量 |
