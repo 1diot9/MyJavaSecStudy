@@ -1,6 +1,6 @@
 2026-12-06
 
-- 代码审计新增Tomcat；新增Apache/Tomcat代码库
+- 开源组件分析新增Tomcat；新增Apache/Tomcat代码库
 - AI安全新增Reward Hacking缓解
 
 
