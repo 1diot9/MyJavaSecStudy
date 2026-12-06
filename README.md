@@ -21,7 +21,7 @@
 - [工具开发/二开](#devTools)
 - [代码审计](#代码审计)
 - [代码审计辅助工具](#代码审计辅助工具)
-- [AI安全\/AI For Sec](#AI安全\/AI For Sec)
+- [AI安全/AI For Sec](#AI安全/AI For Sec)
 - [查漏补缺](#查漏补缺)
 - [面经](#面经)
 - [参考学习路线](#参考学习路线)
@@ -32,9 +32,11 @@
 
 <br>
 
-推销一下自己写的白盒审计agent，目前已经获得了44个漏洞编号：
+如果想要水一些CVE，可以看看我写的白盒审计agent，目前已经获得了62个漏洞编号：
 
 https://github.com/1diot9/VulnHunter-White
+
+https://github.com/1diot9/VulnHunter-White/blob/main/CVELIST.md
 
 <br>
 
