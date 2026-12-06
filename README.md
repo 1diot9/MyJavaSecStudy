@@ -21,7 +21,7 @@
 - [工具开发/二开](#devTools)
 - [代码审计](#代码审计)
 - [代码审计辅助工具](#代码审计辅助工具)
-- [AI安全/AI For Sec](#AI安全/AI For Sec)
+- [AI安全\/AI For Sec](#AI安全\/AI For Sec)
 - [查漏补缺](#查漏补缺)
 - [面经](#面经)
 - [参考学习路线](#参考学习路线)
@@ -40,12 +40,7 @@ https://github.com/1diot9/VulnHunter-White
 
 # 更新日志
 
-2026-10-11
-
-- 新增AI安全专题，开源组件专题，面经专题，leetcode专题
-- 更新Fastjson专题，补充了最新的83版本漏洞
-- 更新代码审计工具，添加了我自己写的agent
-- 暑假在实习，最近学习动力又有点丧失，所以好久没更新（
+见[CHANGELOG.md](./CHANGELOG)
 
 # Java基础<a id="Java基础"></a>
 
@@ -743,6 +738,10 @@ payload缩短这部分内容挺多的，感觉能单独研究了。
 
 [某华ICC智能物联综合管理平台历史漏洞分析（一）——从两层接口转发到漏洞利用 | 1diot9's Blog](https://1diot9.github.io/2026/04/16/大华ICC智能物联综合管理平台历史漏洞分析（一）——从两层接口转发到漏洞利用/) 
 
+## Tomcat
+
+[Web中间件漏洞根因分析与审计方法——以Tomcat为例 | 1diot9's Blog](https://1diot9.github.io/2026/12/06/Web中间件漏洞根因分析与审计方法——以Tomcat为例/)
+
 <br>
 
 # 代码审计辅助工具<a id="代码审计辅助工具"></a>
@@ -816,6 +815,8 @@ https://github.com/1diot9/VulnHunter-White 自己写的，当然要放第一个�
 AI安全可以分成两块，一块是AI Sec，就是AI自身的安全，比如提示词注入；另一块是AI For Sec，就是让AI为安全赋能，比如帮忙挖漏洞。
 
 [从DeepAudit、AutoCVE到VulnHunter-White：白盒审计Agent设计笔记](https://xz.aliyun.com/news/92732)
+
+[白盒审计Agent的Reward Hacking：以XSS为例分析误报与验证方法 | 1diot9's Blog](https://1diot9.github.io/2026/12/06/白盒审计Agent的Reward-Hacking：以XSS为例分析误报与验证方法/) 
 
 [AI&Sec知识图谱](https://xz.aliyun.com/picture-catrow?id=6) 
 
