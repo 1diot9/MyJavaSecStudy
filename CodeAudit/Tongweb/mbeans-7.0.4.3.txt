@@ -1,0 +1,527 @@
+java.util.logging:type=Logging ---> javax.management.StandardMBean ---> sun.management.ManagementFactoryHelper$PlatformLoggingImpl
+
+jdk.management.jfr:type=FlightRecorder ---> jdk.management.jfr.FlightRecorderMXBeanImpl ---> jdk.management.jfr.FlightRecorderMXBeanImpl
+
+com.tongweb.deploy:name=DeployCommand,type=DeployCommand ---> com.sun.jmx.mbeanserver.MXBeanSupport ---> com.tongweb.deploy.commands.DeployCommand
+
+openejb:name=DiscoveryRegistry,type=Server ---> com.tongweb.tongejb.monitoring.ManagedMBean ---> com.tongweb.tongejb.monitoring.ManagedMBean
+
+TONGWEB:J2EEApplication=heimdall,J2EEServer=Apache TomEE,WebModule=//admin/heimdall,j2eeType=Servlet,name=ConsoleAgent ---> com.tongweb.catalina.mbeans.ContainerMBean ---> com.tongweb.catalina.core.StandardWrapper
+
+TONGWEB:type=StringCache ---> com.tongweb.web.util.modeler.BaseModelMBean ---> com.tongweb.web.util.buf.StringCache
+
+TONGWEB:type=Server ---> com.tongweb.web.util.modeler.BaseModelMBean ---> com.tongweb.catalina.core.StandardServer
+
+TONGWEB:J2EEApplication=console,J2EEServer=Apache TomEE,WebModule=//admin/console,j2eeType=Filter,name=doAuditLog ---> com.tongweb.web.util.modeler.BaseModelMBean ---> com.tongweb.catalina.core.ApplicationFilterConfig
+
+TONGWEB:context=/ejbserver,host=server,name=ThanosStandardContextValve,type=Valve ---> com.tongweb.web.util.modeler.BaseModelMBean ---> com.tongweb.catalina.core.ThanosStandardContextValve
+
+TONGWEB:J2EEApplication=heimdall,J2EEServer=Apache TomEE,WebModule=//admin/heimdall,j2eeType=Filter,name=i18n ---> com.tongweb.web.util.modeler.BaseModelMBean ---> com.tongweb.catalina.core.ApplicationFilterConfig
+
+TONGWEB:host=admin,type=Host ---> com.tongweb.web.util.modeler.BaseModelMBean ---> com.tongweb.catalina.core.ThanosStandardHost
+
+TONGWEB:J2EEApplication=heimdall,J2EEServer=Apache TomEE,WebModule=//admin/heimdall,j2eeType=Servlet,name=default ---> com.tongweb.catalina.mbeans.ContainerMBean ---> com.tongweb.catalina.core.StandardWrapper
+
+TONGWEB:context=/sysweb,host=admin,type=ThanosTomEEWebappClassLoader ---> com.tongweb.web.util.modeler.BaseModelMBean ---> com.tongweb.tomee.catalina.ThanosTomEEWebappClassLoader
+
+TONGWEB:context=/sysweb,host=admin,type=NamingResources ---> com.tongweb.web.util.modeler.BaseModelMBean ---> com.tongweb.tomee.catalina.OpenEJBNamingResource
+
+TONGWEB:port=5100,type=ProtocolHandler ---> com.tongweb.web.util.modeler.BaseModelMBean ---> com.tongweb.coyote.http11.Http11NioProtocol
+
+TONGWEB:name="http-nio-5100",type=GlobalRequestProcessor ---> com.tongweb.web.util.modeler.BaseModelMBean ---> com.tongweb.coyote.RequestGroupInfo
+
+TONGWEB:context=/sysweb,host=admin,name=BasicAuthenticator,type=Valve ---> com.tongweb.web.util.modeler.BaseModelMBean ---> com.tongweb.catalina.authenticator.BasicAuthenticator
+
+TONGWEB:context=/heimdall,host=admin,type=ThanosTomEEWebappClassLoader ---> com.tongweb.web.util.modeler.BaseModelMBean ---> com.tongweb.tomee.catalina.ThanosTomEEWebappClassLoader
+
+TONGWEB:host=admin,type=Deployer ---> com.tongweb.web.util.modeler.BaseModelMBean ---> com.tongweb.web.thanos.startup.ThanosHostConfig
+
+TONGWEB:J2EEApplication=heimdall,J2EEServer=Apache TomEE,j2eeType=WebModule,name=//admin/heimdall ---> com.tongweb.web.util.modeler.BaseModelMBean ---> com.tongweb.catalina.core.ThanosStandardContext
+
+TONGWEB:J2EEApplication=sysweb,J2EEServer=Apache TomEE,WebModule=//admin/sysweb,j2eeType=Servlet,name=jsp ---> com.tongweb.catalina.mbeans.ContainerMBean ---> com.tongweb.catalina.core.StandardWrapper
+
+TONGWEB:J2EEApplication=none,J2EEServer=none,WebModule=//server/ejbserver,j2eeType=Servlet,name=ServerServlet ---> com.tongweb.catalina.mbeans.ContainerMBean ---> com.tongweb.catalina.core.StandardWrapper
+
+TONGWEB:J2EEApplication=console,J2EEServer=Apache TomEE,j2eeType=WebModule,name=//admin/console ---> com.tongweb.web.util.modeler.BaseModelMBean ---> com.tongweb.catalina.core.ThanosStandardContext
+
+TONGWEB:type=Service ---> com.tongweb.web.util.modeler.BaseModelMBean ---> com.tongweb.catalina.core.ThanosStandardService
+
+TONGWEB:context=/heimdall,host=admin,type=WebResourceRoot ---> com.tongweb.web.util.modeler.BaseModelMBean ---> com.tongweb.catalina.webresources.StandardRoot
+
+TONGWEB:context=/sysweb,host=admin,realmPath=/tomee,type=Realm ---> com.tongweb.web.util.modeler.BaseModelMBean ---> com.tongweb.tomee.catalina.TomEERealm
+
+TONGWEB:context=/sysweb,host=admin,name=ThanosStandardContextValve,type=Valve ---> com.tongweb.web.util.modeler.BaseModelMBean ---> com.tongweb.catalina.core.ThanosStandardContextValve
+
+TONGWEB:J2EEApplication=sysweb,J2EEServer=Apache TomEE,WebModule=//admin/sysweb,j2eeType=Filter,name=Webtier WebSocket (JSR356) Filter ---> com.tongweb.web.util.modeler.BaseModelMBean ---> com.tongweb.catalina.core.ApplicationFilterConfig
+
+TONGWEB:context=/console,host=admin,type=WebResourceRoot ---> com.tongweb.web.util.modeler.BaseModelMBean ---> com.tongweb.catalina.webresources.StandardRoot
+
+TONGWEB:host=server,name=ThanosErrorReportValve,type=Valve ---> com.tongweb.web.util.modeler.BaseModelMBean ---> com.tongweb.catalina.valves.ThanosErrorReportValve
+
+TONGWEB:context=/console,host=admin,type=Manager ---> com.tongweb.web.util.modeler.BaseModelMBean ---> com.tongweb.catalina.session.StandardManager
+
+TONGWEB:realmPath=defaultRealm/realm0,type=Realm ---> com.tongweb.web.util.modeler.BaseModelMBean ---> com.tongweb.catalina.realm.ThanosJAASRealm
+
+TONGWEB:port=8088,type=ProtocolHandler ---> com.tongweb.web.util.modeler.BaseModelMBean ---> com.tongweb.coyote.http11.Http11Nio2Protocol
+
+TONGWEB:context=/console,host=admin,type=ThanosTomEEWebappClassLoader ---> com.tongweb.web.util.modeler.BaseModelMBean ---> com.tongweb.tomee.catalina.ThanosTomEEWebappClassLoader
+
+TONGWEB:host=admin,name=AccessLogValve,type=Valve ---> com.tongweb.web.util.modeler.BaseModelMBean ---> com.tongweb.catalina.valves.AccessLogValve
+
+TONGWEB:name=HttpRequest1,type=RequestProcessor,worker="http-nio2-9060" ---> com.tongweb.web.util.modeler.BaseModelMBean ---> com.tongweb.coyote.RequestInfo
+
+TONGWEB:host=admin,name=OpenEJBSecurityListener$RequestCapturer,type=Valve ---> com.tongweb.web.util.modeler.BaseModelMBean ---> com.tongweb.tomee.catalina.OpenEJBSecurityListener$RequestCapturer
+
+TONGWEB:context=/ejbserver,host=server,type=NamingResources ---> com.tongweb.catalina.mbeans.NamingResourcesMBean ---> com.tongweb.catalina.deploy.NamingResourcesImpl
+
+TONGWEB:context=/heimdall,host=admin,name=Cache,type=WebResourceRoot ---> com.tongweb.web.util.modeler.BaseModelMBean ---> com.tongweb.catalina.webresources.Cache
+
+TONGWEB:J2EEApplication=sysweb,J2EEServer=Apache TomEE,WebModule=//admin/sysweb,j2eeType=Servlet,name=dummy ---> com.tongweb.catalina.mbeans.ContainerMBean ---> com.tongweb.catalina.core.StandardWrapper
+
+TONGWEB:context=/console,host=admin,name=OpenEJBValve,type=Valve ---> com.tongweb.web.util.modeler.BaseModelMBean ---> com.tongweb.tomee.catalina.OpenEJBValve
+
+TONGWEB:name=ThanosStandardEngineValve,type=Valve ---> com.tongweb.web.util.modeler.BaseModelMBean ---> com.tongweb.catalina.core.ThanosStandardEngineValve
+
+TONGWEB:host=admin,name=ThanosErrorReportValve,type=Valve ---> com.tongweb.web.util.modeler.BaseModelMBean ---> com.tongweb.catalina.valves.ThanosErrorReportValve
+
+TONGWEB:host=server,type=Deployer ---> com.tongweb.web.util.modeler.BaseModelMBean ---> com.tongweb.web.thanos.startup.ThanosHostConfig
+
+TONGWEB:J2EEApplication=console,J2EEServer=Apache TomEE,WebModule=//admin/console,j2eeType=Filter,name=i18n ---> com.tongweb.web.util.modeler.BaseModelMBean ---> com.tongweb.catalina.core.ApplicationFilterConfig
+
+TONGWEB:J2EEApplication=heimdall,J2EEServer=Apache TomEE,WebModule=//admin/heimdall,j2eeType=Servlet,name=springmvc ---> com.tongweb.catalina.mbeans.ContainerMBean ---> com.tongweb.catalina.core.StandardWrapper
+
+TONGWEB:J2EEApplication=console,J2EEServer=Apache TomEE,WebModule=//admin/console,j2eeType=Servlet,name=springmvc ---> com.tongweb.catalina.mbeans.ContainerMBean ---> com.tongweb.catalina.core.StandardWrapper
+
+TONGWEB:J2EEApplication=heimdall,J2EEServer=Apache TomEE,WebModule=//admin/heimdall,j2eeType=Servlet,name=com.tongweb.console.deployer.controller.Upload ---> com.tongweb.catalina.mbeans.ContainerMBean ---> com.tongweb.catalina.core.StandardWrapper
+
+TONGWEB:context=/console,host=admin,name=Cache,type=WebResourceRoot ---> com.tongweb.web.util.modeler.BaseModelMBean ---> com.tongweb.catalina.webresources.Cache
+
+TONGWEB:context=/ejbserver,host=server,name=OpenEJBValve,type=Valve ---> com.tongweb.web.util.modeler.BaseModelMBean ---> com.tongweb.tomee.catalina.OpenEJBValve
+
+TONGWEB:context=/ejbserver,host=server,type=Manager ---> com.tongweb.web.util.modeler.BaseModelMBean ---> com.tongweb.catalina.session.StandardManager
+
+TONGWEB:host=server,name=AccessLogValve,type=Valve ---> com.tongweb.web.util.modeler.BaseModelMBean ---> com.tongweb.catalina.valves.AccessLogValve
+
+TONGWEB:context=/sysweb,host=admin,name=Cache,type=WebResourceRoot ---> com.tongweb.web.util.modeler.BaseModelMBean ---> com.tongweb.catalina.webresources.Cache
+
+TONGWEB:port=5100,type=Connector ---> com.tongweb.web.util.modeler.BaseModelMBean ---> com.tongweb.catalina.connector.ThanosConnector
+
+TONGWEB:host=server,name=StandardHostValve,type=Valve ---> com.tongweb.web.util.modeler.BaseModelMBean ---> com.tongweb.catalina.core.StandardHostValve
+
+TONGWEB:context=/console,host=admin,name=ThanosStandardContextValve,type=Valve ---> com.tongweb.web.util.modeler.BaseModelMBean ---> com.tongweb.catalina.core.ThanosStandardContextValve
+
+TONGWEB:J2EEApplication=heimdall,J2EEServer=Apache TomEE,WebModule=//admin/heimdall,j2eeType=Servlet,name=upload-invoker ---> com.tongweb.catalina.mbeans.ContainerMBean ---> com.tongweb.catalina.core.StandardWrapper
+
+TONGWEB:port=9060,type=Connector ---> com.tongweb.web.util.modeler.BaseModelMBean ---> com.tongweb.catalina.connector.ThanosConnector
+
+TONGWEB:context=/console,host=admin,name=ThanosFormAuthenticator,type=Valve ---> com.tongweb.web.util.modeler.BaseModelMBean ---> com.tongweb.catalina.authenticator.ThanosFormAuthenticator
+
+TONGWEB:context=/sysweb,host=admin,type=Loader ---> com.tongweb.web.util.modeler.BaseModelMBean ---> com.tongweb.tomee.catalina.TomEEWebappLoader
+
+TONGWEB:J2EEApplication=console,J2EEServer=Apache TomEE,WebModule=//admin/console,j2eeType=Servlet,name=upload-invoker ---> com.tongweb.catalina.mbeans.ContainerMBean ---> com.tongweb.catalina.core.StandardWrapper
+
+TONGWEB:J2EEApplication=heimdall,J2EEServer=Apache TomEE,WebModule=//admin/heimdall,j2eeType=Servlet,name=com.tongweb.heimdall.deployer.controller.Upload ---> com.tongweb.catalina.mbeans.ContainerMBean ---> com.tongweb.catalina.core.StandardWrapper
+
+TONGWEB:J2EEApplication=console,J2EEServer=Apache TomEE,WebModule=//admin/console,j2eeType=Servlet,name=jsp ---> com.tongweb.catalina.mbeans.ContainerMBean ---> com.tongweb.catalina.core.StandardWrapper
+
+TONGWEB:host=admin,name=StandardHostValve,type=Valve ---> com.tongweb.web.util.modeler.BaseModelMBean ---> com.tongweb.catalina.core.StandardHostValve
+
+TONGWEB:context=/heimdall,host=admin,type=Loader ---> com.tongweb.web.util.modeler.BaseModelMBean ---> com.tongweb.tomee.catalina.TomEEWebappLoader
+
+TONGWEB:context=/console,host=admin,type=Loader ---> com.tongweb.web.util.modeler.BaseModelMBean ---> com.tongweb.tomee.catalina.TomEEWebappLoader
+
+TONGWEB:type=Mapper ---> com.tongweb.web.util.modeler.BaseModelMBean ---> com.tongweb.catalina.mapper.MapperListener
+
+TONGWEB:context=/sysweb,host=admin,type=Manager ---> com.tongweb.web.util.modeler.BaseModelMBean ---> com.tongweb.catalina.session.StandardManager
+
+TONGWEB:type=Engine ---> com.tongweb.web.util.modeler.BaseModelMBean ---> com.tongweb.catalina.core.ThanosStandardEngine
+
+TONGWEB:J2EEApplication=console,J2EEServer=Apache TomEE,WebModule=//admin/console,j2eeType=Servlet,name=default ---> com.tongweb.catalina.mbeans.ContainerMBean ---> com.tongweb.catalina.core.StandardWrapper
+
+TONGWEB:context=/sysweb,host=admin,type=WebResourceRoot ---> com.tongweb.web.util.modeler.BaseModelMBean ---> com.tongweb.catalina.webresources.StandardRoot
+
+TONGWEB:J2EEApplication=console,J2EEServer=Apache TomEE,WebModule=//admin/console,j2eeType=Servlet,name=com.tongweb.console.util.AuthImage ---> com.tongweb.catalina.mbeans.ContainerMBean ---> com.tongweb.catalina.core.StandardWrapper
+
+TONGWEB:J2EEApplication=heimdall,J2EEServer=Apache TomEE,WebModule=//admin/heimdall,j2eeType=Filter,name=Webtier WebSocket (JSR356) Filter ---> com.tongweb.web.util.modeler.BaseModelMBean ---> com.tongweb.catalina.core.ApplicationFilterConfig
+
+TONGWEB:type=MBeanFactory ---> com.tongweb.web.util.modeler.BaseModelMBean ---> com.tongweb.catalina.mbeans.MBeanFactory
+
+TONGWEB:J2EEApplication=sysweb,J2EEServer=Apache TomEE,WebModule=//admin/sysweb,j2eeType=Servlet,name=rjcs ---> com.tongweb.catalina.mbeans.ContainerMBean ---> com.tongweb.catalina.core.StandardWrapper
+
+TONGWEB:J2EEApplication=console,J2EEServer=Apache TomEE,WebModule=//admin/console,j2eeType=Filter,name=authorityfilter ---> com.tongweb.web.util.modeler.BaseModelMBean ---> com.tongweb.catalina.core.ApplicationFilterConfig
+
+TONGWEB:context=/heimdall,host=admin,name=OpenEJBValve,type=Valve ---> com.tongweb.web.util.modeler.BaseModelMBean ---> com.tongweb.tomee.catalina.OpenEJBValve
+
+TONGWEB:J2EEApplication=console,J2EEServer=Apache TomEE,WebModule=//admin/console,j2eeType=Filter,name=jee7 webconsole filter ---> com.tongweb.web.util.modeler.BaseModelMBean ---> com.tongweb.catalina.core.ApplicationFilterConfig
+
+TONGWEB:J2EEApplication=console,J2EEServer=Apache TomEE,WebModule=//admin/console,j2eeType=Servlet,name=com.tongweb.console.deployer.controller.Upload ---> com.tongweb.catalina.mbeans.ContainerMBean ---> com.tongweb.catalina.core.StandardWrapper
+
+TONGWEB:J2EEApplication=console,J2EEServer=Apache TomEE,WebModule=//admin/console,j2eeType=Servlet,name=com.tongweb.console.asdp.controller.Upload ---> com.tongweb.catalina.mbeans.ContainerMBean ---> com.tongweb.catalina.core.StandardWrapper
+
+TONGWEB:context=/heimdall,host=admin,name=ThanosStandardContextValve,type=Valve ---> com.tongweb.web.util.modeler.BaseModelMBean ---> com.tongweb.catalina.core.ThanosStandardContextValve
+
+TONGWEB:type=NamingResources ---> com.tongweb.catalina.mbeans.NamingResourcesMBean ---> com.tongweb.catalina.deploy.NamingResourcesImpl
+
+TONGWEB:port=9060,type=ProtocolHandler ---> com.tongweb.web.util.modeler.BaseModelMBean ---> com.tongweb.coyote.http11.Http11Nio2Protocol
+
+TONGWEB:J2EEApplication=none,J2EEServer=none,j2eeType=WebModule,name=//server/ejbserver ---> com.tongweb.web.util.modeler.BaseModelMBean ---> com.tongweb.tomee.catalina.remote.TomEERemoteWebapp
+
+TONGWEB:context=/console,host=admin,type=NamingResources ---> com.tongweb.web.util.modeler.BaseModelMBean ---> com.tongweb.tomee.catalina.OpenEJBNamingResource
+
+TONGWEB:J2EEApplication=heimdall,J2EEServer=Apache TomEE,WebModule=//admin/heimdall,j2eeType=Servlet,name=com.tongweb.heimdall.asdp.controller.Upload ---> com.tongweb.catalina.mbeans.ContainerMBean ---> com.tongweb.catalina.core.StandardWrapper
+
+TONGWEB:context=/ejbserver,host=server,name=Cache,type=WebResourceRoot ---> com.tongweb.web.util.modeler.BaseModelMBean ---> com.tongweb.catalina.webresources.Cache
+
+TONGWEB:host=server,name=OpenEJBSecurityListener$RequestCapturer,type=Valve ---> com.tongweb.web.util.modeler.BaseModelMBean ---> com.tongweb.tomee.catalina.OpenEJBSecurityListener$RequestCapturer
+
+TONGWEB:name="http-nio2-9060",type=ThreadPool ---> com.tongweb.web.util.modeler.BaseModelMBean ---> com.tongweb.web.util.net.ThanosNio2Endpoint
+
+TONGWEB:J2EEApplication=heimdall,J2EEServer=Apache TomEE,WebModule=//admin/heimdall,j2eeType=Filter,name=jee7 webconsole filter ---> com.tongweb.web.util.modeler.BaseModelMBean ---> com.tongweb.catalina.core.ApplicationFilterConfig
+
+TONGWEB:J2EEApplication=sysweb,J2EEServer=Apache TomEE,j2eeType=WebModule,name=//admin/sysweb ---> com.tongweb.web.util.modeler.BaseModelMBean ---> com.tongweb.catalina.core.ThanosStandardContext
+
+TONGWEB:J2EEApplication=console,J2EEServer=Apache TomEE,WebModule=//admin/console,j2eeType=Filter,name=Set Character Encoding ---> com.tongweb.web.util.modeler.BaseModelMBean ---> com.tongweb.catalina.core.ApplicationFilterConfig
+
+TONGWEB:realmPath=/tomee,type=Realm ---> com.tongweb.web.util.modeler.BaseModelMBean ---> com.tongweb.tomee.catalina.TomEERealm
+
+TONGWEB:name="http-nio2-8088",type=GlobalRequestProcessor ---> com.tongweb.web.util.modeler.BaseModelMBean ---> com.tongweb.coyote.RequestGroupInfo
+
+TONGWEB:J2EEApplication=heimdall,J2EEServer=Apache TomEE,WebModule=//admin/heimdall,j2eeType=Servlet,name=com.tongweb.console.util.AuthImage ---> com.tongweb.catalina.mbeans.ContainerMBean ---> com.tongweb.catalina.core.StandardWrapper
+
+TONGWEB:host=server,type=Host ---> com.tongweb.web.util.modeler.BaseModelMBean ---> com.tongweb.catalina.core.ThanosStandardHost
+
+TONGWEB:context=/heimdall,host=admin,type=NamingResources ---> com.tongweb.web.util.modeler.BaseModelMBean ---> com.tongweb.tomee.catalina.OpenEJBNamingResource
+
+TONGWEB:context=/sysweb,host=admin,name=OpenEJBValve,type=Valve ---> com.tongweb.web.util.modeler.BaseModelMBean ---> com.tongweb.tomee.catalina.OpenEJBValve
+
+TONGWEB:context=/heimdall,host=admin,type=Manager ---> com.tongweb.web.util.modeler.BaseModelMBean ---> com.tongweb.catalina.session.StandardManager
+
+TONGWEB:name=RealmValve,type=Valve ---> com.tongweb.web.util.modeler.BaseModelMBean ---> com.tongweb.catalina.realm.RealmValve
+
+TONGWEB:J2EEApplication=console,J2EEServer=Apache TomEE,WebModule=//admin/console,j2eeType=Filter,name=loginfilter ---> com.tongweb.web.util.modeler.BaseModelMBean ---> com.tongweb.catalina.core.ApplicationFilterConfig
+
+TONGWEB:J2EEApplication=console,J2EEServer=Apache TomEE,WebModule=//admin/console,j2eeType=Filter,name=Webtier WebSocket (JSR356) Filter ---> com.tongweb.web.util.modeler.BaseModelMBean ---> com.tongweb.catalina.core.ApplicationFilterConfig
+
+TONGWEB:name="http-nio2-8088",type=ThreadPool ---> com.tongweb.web.util.modeler.BaseModelMBean ---> com.tongweb.web.util.net.ThanosNio2Endpoint
+
+TONGWEB:J2EEApplication=heimdall,J2EEServer=Apache TomEE,WebModule=//admin/heimdall,j2eeType=Filter,name=Set Character Encoding ---> com.tongweb.web.util.modeler.BaseModelMBean ---> com.tongweb.catalina.core.ApplicationFilterConfig
+
+TONGWEB:realmPath=defaultRealm,type=Realm ---> com.tongweb.web.util.modeler.BaseModelMBean ---> com.tongweb.catalina.realm.LockOutRealm
+
+TONGWEB:J2EEApplication=heimdall,J2EEServer=Apache TomEE,WebModule=//admin/heimdall,j2eeType=Servlet,name=jsp ---> com.tongweb.catalina.mbeans.ContainerMBean ---> com.tongweb.catalina.core.StandardWrapper
+
+TONGWEB:port=8088,type=Connector ---> com.tongweb.web.util.modeler.BaseModelMBean ---> com.tongweb.catalina.connector.ThanosConnector
+
+TONGWEB:context=/ejbserver,host=server,type=WebResourceRoot ---> com.tongweb.web.util.modeler.BaseModelMBean ---> com.tongweb.catalina.webresources.StandardRoot
+
+TONGWEB:J2EEApplication=heimdall,J2EEServer=Apache TomEE,WebModule=//admin/heimdall,j2eeType=Servlet,name=MasterServlet ---> com.tongweb.catalina.mbeans.ContainerMBean ---> com.tongweb.catalina.core.StandardWrapper
+
+TONGWEB:context=/heimdall,host=admin,name=ThanosFormAuthenticator,type=Valve ---> com.tongweb.web.util.modeler.BaseModelMBean ---> com.tongweb.catalina.authenticator.ThanosFormAuthenticator
+
+TONGWEB:name="http-nio-5100",type=ThreadPool ---> com.tongweb.web.util.modeler.BaseModelMBean ---> com.tongweb.web.util.net.ThanosNioEndpoint
+
+TONGWEB:J2EEApplication=sysweb,J2EEServer=Apache TomEE,WebModule=//admin/sysweb,j2eeType=Servlet,name=default ---> com.tongweb.catalina.mbeans.ContainerMBean ---> com.tongweb.catalina.core.StandardWrapper
+
+TONGWEB:J2EEApplication=heimdall,J2EEServer=Apache TomEE,WebModule=//admin/heimdall,j2eeType=Filter,name=loginfilter ---> com.tongweb.web.util.modeler.BaseModelMBean ---> com.tongweb.catalina.core.ApplicationFilterConfig
+
+TONGWEB:name="http-nio2-9060",type=GlobalRequestProcessor ---> com.tongweb.web.util.modeler.BaseModelMBean ---> com.tongweb.coyote.RequestGroupInfo
+
+openejb.management:EJBModule=file_/tongweb/applications/sysweb/,J2EEApplication=<empty>,J2EEServer=openejb,StatelessSessionBean=sysweb.Comp,j2eeType=Invocations,name=sysweb.Comp ---> com.tongweb.tongejb.monitoring.ManagedMBean ---> com.tongweb.tongejb.monitoring.ManagedMBean
+
+openejb.management:DataSource=singleton,ObjectType=containers ---> com.tongweb.tongejb.monitoring.DynamicMBeanWrapper ---> com.tongweb.tongejb.monitoring.DynamicMBeanWrapper
+
+openejb.management:EJBModule=file_/tongweb/applications/console/,J2EEApplication=<empty>,J2EEServer=openejb,StatelessSessionBean=console.Comp,j2eeType=Invocations,name=console.Comp ---> com.tongweb.tongejb.monitoring.ManagedMBean ---> com.tongweb.tongejb.monitoring.ManagedMBean
+
+openejb.management:DataSource=stateless,ObjectType=containers ---> com.tongweb.tongejb.monitoring.DynamicMBeanWrapper ---> com.tongweb.tongejb.monitoring.DynamicMBeanWrapper
+
+openejb.management:DataSource=stateful,ObjectType=containers ---> com.tongweb.tongejb.monitoring.DynamicMBeanWrapper ---> com.tongweb.tongejb.monitoring.DynamicMBeanWrapper
+
+openejb.management:EJBModule=file_/tongweb/applications/heimdall/,J2EEApplication=<empty>,J2EEServer=openejb,StatelessSessionBean=heimdall.Comp,j2eeType=Invocations,name=heimdall.Comp ---> com.tongweb.tongejb.monitoring.ManagedMBean ---> com.tongweb.tongejb.monitoring.ManagedMBean
+
+openejb.management:j2eeType=TransactionManager ---> com.tongweb.tongejb.monitoring.DynamicMBeanWrapper ---> com.tongweb.tongejb.monitoring.DynamicMBeanWrapper
+
+openejb.management:DataSource=genericra,ObjectType=containers ---> com.tongweb.tongejb.monitoring.DynamicMBeanWrapper ---> com.tongweb.tongejb.monitoring.DynamicMBeanWrapper
+
+openejb.management:DataSource=Default Managed Container,ObjectType=containers ---> com.tongweb.tongejb.monitoring.DynamicMBeanWrapper ---> com.tongweb.tongejb.monitoring.DynamicMBeanWrapper
+
+java.nio:name=direct,type=BufferPool ---> javax.management.StandardMBean ---> sun.management.ManagementFactoryHelper$1
+
+java.nio:name=mapped,type=BufferPool ---> javax.management.StandardMBean ---> sun.management.ManagementFactoryHelper$1
+
+monitor:group=ejb-container,name=beanMethodStats ---> com.tongweb.tongejb.monitoring.ManagedMBean ---> com.tongweb.tongejb.monitoring.ManagedMBean
+
+monitor:group=ejb-container,name=mdbBeanStats ---> com.tongweb.tongejb.monitoring.ManagedMBean ---> com.tongweb.tongejb.monitoring.ManagedMBean
+
+monitor:group=ejb-container,name=statelessBeanStats ---> com.tongweb.tongejb.monitoring.ManagedMBean ---> com.tongweb.tongejb.monitoring.ManagedMBean
+
+monitor:name=listeners,type=HttpListenerMonitor ---> com.sun.jmx.mbeanserver.MXBeanSupport ---> com.tongweb.server.monitor.mbeans.HttpListenerMonitor
+
+monitor:group=ejb-container,name=stateful ---> com.tongweb.tongejb.monitoring.ManagedMBean ---> com.tongweb.tongejb.monitoring.ManagedMBean
+
+monitor:group=ejb-container,name=singletonBeanStats ---> com.tongweb.tongejb.monitoring.ManagedMBean ---> com.tongweb.tongejb.monitoring.ManagedMBean
+
+monitor:name=systemStatus,type=SystemStatusMonitor ---> com.sun.jmx.mbeanserver.MXBeanSupport ---> com.tongweb.server.monitor.mbeans.SystemStatusMonitor
+
+monitor:group=ejb-container,name=statefulBeanStats ---> com.tongweb.tongejb.monitoring.ManagedMBean ---> com.tongweb.tongejb.monitoring.ManagedMBean
+
+monitor:name=trans,type=TransactionManagerMonitor ---> com.sun.jmx.mbeanserver.MXBeanSupport ---> com.tongweb.server.monitor.mbeans.TransactionManagerMonitor
+
+JMImplementation:type=MBeanServerDelegate ---> com.sun.jmx.mbeanserver.MBeanServerDelegateImpl ---> com.sun.jmx.mbeanserver.MBeanServerDelegateImpl
+
+java.lang:name=PS Scavenge,type=GarbageCollector ---> javax.management.StandardEmitterMBean ---> sun.management.GarbageCollectorImpl
+
+java.lang:type=Threading ---> javax.management.StandardMBean ---> sun.management.ThreadImpl
+
+java.lang:name=PS Old Gen,type=MemoryPool ---> javax.management.StandardMBean ---> sun.management.MemoryPoolImpl
+
+java.lang:type=Memory ---> javax.management.StandardEmitterMBean ---> sun.management.MemoryImpl
+
+java.lang:name=Metaspace,type=MemoryPool ---> javax.management.StandardMBean ---> sun.management.MemoryPoolImpl
+
+java.lang:name=PS Survivor Space,type=MemoryPool ---> javax.management.StandardMBean ---> sun.management.MemoryPoolImpl
+
+java.lang:type=OperatingSystem ---> javax.management.StandardMBean ---> sun.management.OperatingSystemImpl
+
+java.lang:name=PS Eden Space,type=MemoryPool ---> javax.management.StandardMBean ---> sun.management.MemoryPoolImpl
+
+java.lang:name=CodeCacheManager,type=MemoryManager ---> javax.management.StandardEmitterMBean ---> sun.management.MemoryManagerImpl
+
+java.lang:name=Code Cache,type=MemoryPool ---> javax.management.StandardMBean ---> sun.management.MemoryPoolImpl
+
+java.lang:name=Compressed Class Space,type=MemoryPool ---> javax.management.StandardMBean ---> sun.management.MemoryPoolImpl
+
+java.lang:type=ClassLoading ---> javax.management.StandardMBean ---> sun.management.ClassLoadingImpl
+
+java.lang:type=Compilation ---> javax.management.StandardMBean ---> sun.management.CompilationImpl
+
+java.lang:name=PS MarkSweep,type=GarbageCollector ---> javax.management.StandardEmitterMBean ---> sun.management.GarbageCollectorImpl
+
+java.lang:name=Metaspace Manager,type=MemoryManager ---> javax.management.StandardEmitterMBean ---> sun.management.MemoryManagerImpl
+
+java.lang:type=Runtime ---> javax.management.StandardMBean ---> sun.management.RuntimeImpl
+
+com.sun.management:type=HotSpotDiagnostic ---> javax.management.StandardMBean ---> sun.management.HotSpotDiagnostic
+
+com.sun.management:type=DiagnosticCommand ---> sun.management.DiagnosticCommandImpl ---> sun.management.DiagnosticCommandImpl
+
+config:name=Ltpa,parent=/Tongweb/Server/WebContainer/VirtualHost[server] ---> com.tongweb.commons.modeler.BaseModelMBean ---> com.tongweb.config.bean.Ltpa
+
+config:name=Property[blacklist.expired.hours],parent=/Tongweb/Server/WebContainer ---> com.tongweb.commons.modeler.BaseModelMBean ---> com.tongweb.config.bean.Property
+
+config:name=Property[SupportsXA],parent=/Tongweb/Apps/ConnectorApp[genericra] ---> com.tongweb.commons.modeler.BaseModelMBean ---> com.tongweb.config.bean.Property
+
+config:name=HttpListener[tong-http-listener],parent=/Tongweb/Server/WebContainer ---> com.tongweb.commons.modeler.BaseModelMBean ---> com.tongweb.config.bean.HttpListener
+
+config:name=MonitorService,parent=/Tongweb/Server ---> com.tongweb.commons.modeler.BaseModelMBean ---> com.tongweb.config.bean.MonitorService
+
+config:name=WebApp[heimdall],parent=/Tongweb/Apps ---> com.tongweb.commons.modeler.BaseModelMBean ---> com.tongweb.config.bean.WebApp
+
+config:name=VirtualHost[server],parent=/Tongweb/Server/WebContainer ---> com.tongweb.commons.modeler.BaseModelMBean ---> com.tongweb.config.bean.VirtualHost
+
+config:name=HotDeploy,parent=/Tongweb ---> com.tongweb.commons.modeler.BaseModelMBean ---> com.tongweb.config.bean.HotDeploy
+
+config:name=Snapshot,parent=/Tongweb ---> com.tongweb.commons.modeler.BaseModelMBean ---> com.tongweb.config.bean.Snapshot
+
+config:name=Protocol,parent=/Tongweb/Server/WebContainer/HttpListener[ejb-server-listener] ---> com.tongweb.commons.modeler.BaseModelMBean ---> com.tongweb.config.bean.Protocol
+
+config:name=Sso,parent=/Tongweb/Server/WebContainer/VirtualHost[server] ---> com.tongweb.commons.modeler.BaseModelMBean ---> com.tongweb.config.bean.Sso
+
+config:name=MonitorConfig[JVMMemoryPool],parent=/Tongweb/Server/MonitorService ---> com.tongweb.commons.modeler.BaseModelMBean ---> com.tongweb.config.bean.MonitorConfig
+
+config:name=SnapshotSizeClear,parent=/Tongweb/Snapshot ---> com.tongweb.commons.modeler.BaseModelMBean ---> com.tongweb.config.bean.SnapshotSizeClear
+
+config:name=Protocol,parent=/Tongweb/Server/WebContainer/HttpListener[tong-http-listener] ---> com.tongweb.commons.modeler.BaseModelMBean ---> com.tongweb.config.bean.Protocol
+
+config:name=LogService,parent=/Tongweb/Server ---> com.tongweb.commons.modeler.BaseModelMBean ---> com.tongweb.config.bean.LogService
+
+config:name=MonitorConfig[TWServer],parent=/Tongweb/Server/MonitorService ---> com.tongweb.commons.modeler.BaseModelMBean ---> com.tongweb.config.bean.MonitorConfig
+
+config:name=Property[GroupsFile],parent=/Tongweb/Server/SecurityService/AuthRealm[defaultRealm] ---> com.tongweb.commons.modeler.BaseModelMBean ---> com.tongweb.config.bean.Property
+
+config:name=SnapshotTimeClear,parent=/Tongweb/Snapshot ---> com.tongweb.commons.modeler.BaseModelMBean ---> com.tongweb.config.bean.SnapshotTimeClear
+
+config:name=Ssl,parent=/Tongweb/Server/WebContainer/HttpListener[tong-http-listener] ---> com.tongweb.commons.modeler.BaseModelMBean ---> com.tongweb.config.bean.Ssl
+
+config:name=HttpListener[ejb-server-listener],parent=/Tongweb/Server/WebContainer ---> com.tongweb.commons.modeler.BaseModelMBean ---> com.tongweb.config.bean.HttpListener
+
+config:name=Property[server],parent=/Tongweb/Server/WebContainer/HttpListener[tong-http-listener] ---> com.tongweb.commons.modeler.BaseModelMBean ---> com.tongweb.config.bean.Property
+
+config:name=AutoSnapshot,parent=/Tongweb/Snapshot ---> com.tongweb.commons.modeler.BaseModelMBean ---> com.tongweb.config.bean.AutoSnapshot
+
+config:name=RemoteFilter,parent=/Tongweb/Server/WebContainer/VirtualHost[server] ---> com.tongweb.commons.modeler.BaseModelMBean ---> com.tongweb.config.bean.RemoteFilter
+
+config:name=Apps,parent=/Tongweb ---> com.tongweb.commons.modeler.BaseModelMBean ---> com.tongweb.config.bean.Apps
+
+config:name=Contents,parent=/Tongweb/Snapshot/AutoSnapshot ---> com.tongweb.commons.modeler.BaseModelMBean ---> com.tongweb.config.bean.Contents
+
+config:name=SharedLib[consolejars],parent=/Assets ---> com.tongweb.commons.modeler.BaseModelMBean ---> com.tongweb.config.bean.SharedLib
+
+config:name=Advance,parent=/Tongweb/Server/WebContainer/HttpListener[tong-http-listener] ---> com.tongweb.commons.modeler.BaseModelMBean ---> com.tongweb.config.bean.Advance
+
+config:name=HttpOptions,parent=/Tongweb/Server/WebContainer/HttpListener[tong-http-listener] ---> com.tongweb.commons.modeler.BaseModelMBean ---> com.tongweb.config.bean.HttpOptions
+
+config:name=Property[complete.message.timeout.seconds],parent=/Tongweb/Server/WebContainer ---> com.tongweb.commons.modeler.BaseModelMBean ---> com.tongweb.config.bean.Property
+
+config:name=RemoteFilter,parent=/Tongweb/Server/WebContainer/VirtualHost[admin] ---> com.tongweb.commons.modeler.BaseModelMBean ---> com.tongweb.config.bean.RemoteFilter
+
+config:name=EjbContainer,parent=/Tongweb/Server ---> com.tongweb.commons.modeler.BaseModelMBean ---> com.tongweb.config.bean.EjbContainer
+
+config:name=eventtransaction ---> com.sun.jmx.mbeanserver.StandardMBeanSupport ---> com.tongweb.config.event.EventTransaction
+
+config:name=MonitorConfig[SessionManager],parent=/Tongweb/Server/MonitorService ---> com.tongweb.commons.modeler.BaseModelMBean ---> com.tongweb.config.bean.MonitorConfig
+
+config:name=MonitorConfig[ConnectorAndThreadPool],parent=/Tongweb/Server/MonitorService ---> com.tongweb.commons.modeler.BaseModelMBean ---> com.tongweb.config.bean.MonitorConfig
+
+config:name=WebApp[console],parent=/Tongweb/Apps ---> com.tongweb.commons.modeler.BaseModelMBean ---> com.tongweb.config.bean.WebApp
+
+config:name=Protocol,parent=/Tongweb/Server/WebContainer/HttpListener[system-http-listener] ---> com.tongweb.commons.modeler.BaseModelMBean ---> com.tongweb.config.bean.Protocol
+
+config:name=SecurityService,parent=/Tongweb/Server ---> com.tongweb.commons.modeler.BaseModelMBean ---> com.tongweb.config.bean.SecurityService
+
+config:name=WebContainer,parent=/Tongweb/Server ---> com.tongweb.commons.modeler.BaseModelMBean ---> com.tongweb.config.bean.WebContainer
+
+config:name=SharedLibManager ---> com.sun.jmx.mbeanserver.MXBeanSupport ---> com.tongweb.web.sharedlib.SharedLibManager
+
+config:name=LogSavePath,parent=/Tongweb/Server ---> com.tongweb.commons.modeler.BaseModelMBean ---> com.tongweb.config.bean.LogSavePath
+
+config:name=MonitorConfig[Runtime],parent=/Tongweb/Server/MonitorService ---> com.tongweb.commons.modeler.BaseModelMBean ---> com.tongweb.config.bean.MonitorConfig
+
+config:name=WebApp[sysweb],parent=/Tongweb/Apps ---> com.tongweb.commons.modeler.BaseModelMBean ---> com.tongweb.config.bean.WebApp
+
+config:name=MonitorConfig[ClassLoading],parent=/Tongweb/Server/MonitorService ---> com.tongweb.commons.modeler.BaseModelMBean ---> com.tongweb.config.bean.MonitorConfig
+
+config:name=SharedLibRef[consolejars],parent=/Assets/AppShared[console] ---> com.tongweb.commons.modeler.BaseModelMBean ---> com.tongweb.config.bean.SharedLibRef
+
+config:name=AppShared[heimdall],parent=/Assets ---> com.tongweb.commons.modeler.BaseModelMBean ---> com.tongweb.config.bean.AppShared
+
+config:name=Sso,parent=/Tongweb/Server/WebContainer/VirtualHost[admin] ---> com.tongweb.commons.modeler.BaseModelMBean ---> com.tongweb.config.bean.Sso
+
+config:name=AuthRealm[defaultRealm],parent=/Tongweb/Server/SecurityService ---> com.tongweb.commons.modeler.BaseModelMBean ---> com.tongweb.config.bean.AuthRealm
+
+config:name=Property[RMPolicy],parent=/Tongweb/Apps/ConnectorApp[genericra] ---> com.tongweb.commons.modeler.BaseModelMBean ---> com.tongweb.config.bean.Property
+
+config:name=Property[LogLevel],parent=/Tongweb/Apps/ConnectorApp[genericra] ---> com.tongweb.commons.modeler.BaseModelMBean ---> com.tongweb.config.bean.Property
+
+config:name=JmsService,parent=/Tongweb/Server ---> com.tongweb.commons.modeler.BaseModelMBean ---> com.tongweb.config.bean.JmsService
+
+config:name=AutoDeploy,parent=/Tongweb ---> com.tongweb.commons.modeler.BaseModelMBean ---> com.tongweb.config.bean.AutoDeploy
+
+config:name=JmxService,parent=/Tongweb/Server ---> com.tongweb.commons.modeler.BaseModelMBean ---> com.tongweb.config.bean.JmxService
+
+config:name=MonitorConfig[OperatingSystem],parent=/Tongweb/Server/MonitorService ---> com.tongweb.commons.modeler.BaseModelMBean ---> com.tongweb.config.bean.MonitorConfig
+
+config:name=CompressLogService,parent=/Tongweb/Server ---> com.tongweb.commons.modeler.BaseModelMBean ---> com.tongweb.config.bean.CompressLogService
+
+config:name=SnmpService,parent=/Tongweb/Server ---> com.tongweb.commons.modeler.BaseModelMBean ---> com.tongweb.config.bean.SnmpService
+
+config:name=Property[JndiProperties],parent=/Tongweb/Apps/ConnectorApp[genericra] ---> com.tongweb.commons.modeler.BaseModelMBean ---> com.tongweb.config.bean.Property
+
+config:name=MonitorConfig[TransactionManager],parent=/Tongweb/Server/MonitorService ---> com.tongweb.commons.modeler.BaseModelMBean ---> com.tongweb.config.bean.MonitorConfig
+
+config:name=HttpOptions,parent=/Tongweb/Server/WebContainer/HttpListener[system-http-listener] ---> com.tongweb.commons.modeler.BaseModelMBean ---> com.tongweb.config.bean.HttpOptions
+
+config:name=confighelper ---> com.sun.jmx.mbeanserver.StandardMBeanSupport ---> com.tongweb.config.mbean.ConfigHelper
+
+config:name=HttpListener[system-http-listener],parent=/Tongweb/Server/WebContainer ---> com.tongweb.commons.modeler.BaseModelMBean ---> com.tongweb.config.bean.HttpListener
+
+config:name=Ssl,parent=/Tongweb/Server/WebContainer/HttpListener[ejb-server-listener] ---> com.tongweb.commons.modeler.BaseModelMBean ---> com.tongweb.config.bean.Ssl
+
+config:name=Server,parent=/Tongweb ---> com.tongweb.commons.modeler.BaseModelMBean ---> com.tongweb.config.bean.Server
+
+config:name=MonitorConfig[WebModule],parent=/Tongweb/Server/MonitorService ---> com.tongweb.commons.modeler.BaseModelMBean ---> com.tongweb.config.bean.MonitorConfig
+
+config:name=Advance,parent=/Tongweb/Server/WebContainer/HttpListener[ejb-server-listener] ---> com.tongweb.commons.modeler.BaseModelMBean ---> com.tongweb.config.bean.Advance
+
+config:name=Stateful,parent=/Tongweb/Server/EjbContainer ---> com.tongweb.commons.modeler.BaseModelMBean ---> com.tongweb.config.bean.Stateful
+
+config:name=Ssl,parent=/Tongweb/Server/WebContainer/HttpListener[system-http-listener] ---> com.tongweb.commons.modeler.BaseModelMBean ---> com.tongweb.config.bean.Ssl
+
+config:name=TransactionService,parent=/Tongweb/Server ---> com.tongweb.commons.modeler.BaseModelMBean ---> com.tongweb.config.bean.TransactionService
+
+config:name=ConnectorApp[genericra],parent=/Tongweb/Apps ---> com.tongweb.commons.modeler.BaseModelMBean ---> com.tongweb.config.bean.ConnectorApp
+
+config:name=MonitorConfig[JCA],parent=/Tongweb/Server/MonitorService ---> com.tongweb.commons.modeler.BaseModelMBean ---> com.tongweb.config.bean.MonitorConfig
+
+config:name=SharedLibRef[consolejars],parent=/Assets/AppShared[heimdall] ---> com.tongweb.commons.modeler.BaseModelMBean ---> com.tongweb.config.bean.SharedLibRef
+
+config:name=MonitorConfig[DataSource],parent=/Tongweb/Server/MonitorService ---> com.tongweb.commons.modeler.BaseModelMBean ---> com.tongweb.config.bean.MonitorConfig
+
+config:name=MonitorConfig[Loader],parent=/Tongweb/Server/MonitorService ---> com.tongweb.commons.modeler.BaseModelMBean ---> com.tongweb.config.bean.MonitorConfig
+
+config:name=FileMeta[consolejars],parent=/Assets ---> com.tongweb.commons.modeler.BaseModelMBean ---> com.tongweb.config.bean.FileMeta
+
+config:name=Tongweb,parent=/ ---> com.tongweb.commons.modeler.BaseModelMBean ---> com.tongweb.config.bean.Tongweb
+
+config:name=JCAThreadPool[default-thread-pool],parent=/Tongweb/Server ---> com.tongweb.commons.modeler.BaseModelMBean ---> com.tongweb.config.bean.JCAThreadPool
+
+config:name=MonitorConfig[GarbageCollector],parent=/Tongweb/Server/MonitorService ---> com.tongweb.commons.modeler.BaseModelMBean ---> com.tongweb.config.bean.MonitorConfig
+
+config:name=Property[ProviderIntegrationMode],parent=/Tongweb/Apps/ConnectorApp[genericra] ---> com.tongweb.commons.modeler.BaseModelMBean ---> com.tongweb.config.bean.Property
+
+config:name=Assets,parent=/ ---> com.tongweb.commons.modeler.BaseModelMBean ---> com.tongweb.config.bean.Assets
+
+config:name=Ltpa,parent=/Tongweb/Server/WebContainer/VirtualHost[admin] ---> com.tongweb.commons.modeler.BaseModelMBean ---> com.tongweb.config.bean.Ltpa
+
+config:name=MonitorConfig[JVMThread],parent=/Tongweb/Server/MonitorService ---> com.tongweb.commons.modeler.BaseModelMBean ---> com.tongweb.config.bean.MonitorConfig
+
+config:name=MonitorConfig[ResourceCache],parent=/Tongweb/Server/MonitorService ---> com.tongweb.commons.modeler.BaseModelMBean ---> com.tongweb.config.bean.MonitorConfig
+
+config:name=ModuleLogLevels,parent=/Tongweb/Server/LogService ---> com.tongweb.commons.modeler.BaseModelMBean ---> com.tongweb.config.bean.ModuleLogLevels
+
+config:name=Stateless,parent=/Tongweb/Server/EjbContainer ---> com.tongweb.commons.modeler.BaseModelMBean ---> com.tongweb.config.bean.Stateless
+
+config:name=Mdb,parent=/Tongweb/Server/EjbContainer ---> com.tongweb.commons.modeler.BaseModelMBean ---> com.tongweb.config.bean.Mdb
+
+config:name=Property[max.attack.times],parent=/Tongweb/Server/WebContainer ---> com.tongweb.commons.modeler.BaseModelMBean ---> com.tongweb.config.bean.Property
+
+config:name=AppShared[console],parent=/Assets ---> com.tongweb.commons.modeler.BaseModelMBean ---> com.tongweb.config.bean.AppShared
+
+config:name=MonitorConfig[Memory],parent=/Tongweb/Server/MonitorService ---> com.tongweb.commons.modeler.BaseModelMBean ---> com.tongweb.config.bean.MonitorConfig
+
+config:name=MonitorConfig[Compilation],parent=/Tongweb/Server/MonitorService ---> com.tongweb.commons.modeler.BaseModelMBean ---> com.tongweb.config.bean.MonitorConfig
+
+config:name=MonitorConfig[DataSourceLite],parent=/Tongweb/Server/MonitorService ---> com.tongweb.commons.modeler.BaseModelMBean ---> com.tongweb.config.bean.MonitorConfig
+
+config:name=HttpOptions,parent=/Tongweb/Server/WebContainer/HttpListener[ejb-server-listener] ---> com.tongweb.commons.modeler.BaseModelMBean ---> com.tongweb.config.bean.HttpOptions
+
+config:name=AccessLog,parent=/Tongweb/Server/WebContainer ---> com.tongweb.commons.modeler.BaseModelMBean ---> com.tongweb.config.bean.AccessLog
+
+config:name=VirtualHost[admin],parent=/Tongweb/Server/WebContainer ---> com.tongweb.commons.modeler.BaseModelMBean ---> com.tongweb.config.bean.VirtualHost
+
+config:name=Advance,parent=/Tongweb/Server/WebContainer/HttpListener[system-http-listener] ---> com.tongweb.commons.modeler.BaseModelMBean ---> com.tongweb.config.bean.Advance
+
+config:name=Property[interrupt.current.connect],parent=/Tongweb/Server/WebContainer ---> com.tongweb.commons.modeler.BaseModelMBean ---> com.tongweb.config.bean.Property
+
+config:name=Property[UsersFile],parent=/Tongweb/Server/SecurityService/AuthRealm[defaultRealm] ---> com.tongweb.commons.modeler.BaseModelMBean ---> com.tongweb.config.bean.Property
+
+config:name=Singleton,parent=/Tongweb/Server/EjbContainer ---> com.tongweb.commons.modeler.BaseModelMBean ---> com.tongweb.config.bean.Singleton
+
+Catalina:class=org.apache.lucene.search.ReferenceManager,context=/heimdall,host=admin,name="asdpIndexSearcher",resourcetype=Context,type=Resource ---> com.tongweb.catalina.mbeans.ContextResourceMBean ---> com.tongweb.web.util.descriptor.web.ContextResource
+
+Catalina:class=java.util.Properties,context=/heimdall,host=admin,name="loadAsdpVulType",resourcetype=Context,type=Resource ---> com.tongweb.catalina.mbeans.ContextResourceMBean ---> com.tongweb.web.util.descriptor.web.ContextResource
+
+Catalina:class=java.util.Properties,context=/console,host=admin,name="loadAsdpVulType",resourcetype=Context,type=Resource ---> com.tongweb.catalina.mbeans.ContextResourceMBean ---> com.tongweb.web.util.descriptor.web.ContextResource
+
+Catalina:class=org.apache.lucene.index.IndexWriter,context=/console,host=admin,name="asdpIndexWriter",resourcetype=Context,type=Resource ---> com.tongweb.catalina.mbeans.ContextResourceMBean ---> com.tongweb.web.util.descriptor.web.ContextResource
+
+Catalina:class=org.apache.lucene.index.IndexWriter,context=/heimdall,host=admin,name="asdpIndexWriter",resourcetype=Context,type=Resource ---> com.tongweb.catalina.mbeans.ContextResourceMBean ---> com.tongweb.web.util.descriptor.web.ContextResource
+
+Catalina:class=java.util.Properties,context=/console,host=admin,name="loadAsdpConfig",resourcetype=Context,type=Resource ---> com.tongweb.catalina.mbeans.ContextResourceMBean ---> com.tongweb.web.util.descriptor.web.ContextResource
+
+Catalina:class=org.apache.lucene.search.ReferenceManager,context=/console,host=admin,name="asdpIndexSearcher",resourcetype=Context,type=Resource ---> com.tongweb.catalina.mbeans.ContextResourceMBean ---> com.tongweb.web.util.descriptor.web.ContextResource
+
+Catalina:context=/console,host=admin,name=comp/ComponentName,resourcetype=Context,type=Environment ---> com.tongweb.catalina.mbeans.ContextEnvironmentMBean ---> com.tongweb.web.util.descriptor.web.ContextEnvironment
+
+Catalina:context=/console,host=admin,name=module/ModuleName,resourcetype=Context,type=Environment ---> com.tongweb.catalina.mbeans.ContextEnvironmentMBean ---> com.tongweb.web.util.descriptor.web.ContextEnvironment
+
+Catalina:context=/heimdall,host=admin,name=comp/ComponentName,resourcetype=Context,type=Environment ---> com.tongweb.catalina.mbeans.ContextEnvironmentMBean ---> com.tongweb.web.util.descriptor.web.ContextEnvironment
+
+Catalina:class=java.util.Properties,context=/heimdall,host=admin,name="loadAsdpConfig",resourcetype=Context,type=Resource ---> com.tongweb.catalina.mbeans.ContextResourceMBean ---> com.tongweb.web.util.descriptor.web.ContextResource
+
+Catalina:context=/heimdall,host=admin,name=module/ModuleName,resourcetype=Context,type=Environment ---> com.tongweb.catalina.mbeans.ContextEnvironmentMBean ---> com.tongweb.web.util.descriptor.web.ContextEnvironment
+
+Catalina:context=/sysweb,host=admin,name=module/ModuleName,resourcetype=Context,type=Environment ---> com.tongweb.catalina.mbeans.ContextEnvironmentMBean ---> com.tongweb.web.util.descriptor.web.ContextEnvironment
+
+Catalina:context=/sysweb,host=admin,name=comp/ComponentName,resourcetype=Context,type=Environment ---> com.tongweb.catalina.mbeans.ContextEnvironmentMBean ---> com.tongweb.web.util.descriptor.web.ContextEnvironment
+
+Catalina:class=com.sun.genericra.GenericJMSRA,name="genericraRA",resourcetype=Global,type=Resource ---> com.tongweb.catalina.mbeans.ContextResourceMBean ---> com.tongweb.web.util.descriptor.web.ContextResource
